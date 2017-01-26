@@ -12,7 +12,7 @@ Change directory:
 
 Install dependencies:
 
-    sudo pip install qr
+    sudo pip install qrcode
 
 Install the daemon:
 
